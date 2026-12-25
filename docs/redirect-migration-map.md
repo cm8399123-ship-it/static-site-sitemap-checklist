@@ -20,4 +20,6 @@ If a retired guide has no comparable replacement, give it a deliberate retiremen
 
 ## Related resource
 
-Site: https://tableplusapkdownload.com/
+Site: sportsplusapkdownload.com
+
+[Visit sportsplusapkdownload.com](https://sportsplusapkdownload.com/)
