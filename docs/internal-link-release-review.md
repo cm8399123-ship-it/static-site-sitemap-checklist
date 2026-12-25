@@ -20,4 +20,6 @@ An incorrect relative path in a shared footer may pass on the homepage while fai
 
 ## Related resource
 
-Site: https://tableplusslot.com/
+Site: sportsplusdownloadapk.com
+
+[Visit sportsplusdownloadapk.com](https://sportsplusdownloadapk.com/)

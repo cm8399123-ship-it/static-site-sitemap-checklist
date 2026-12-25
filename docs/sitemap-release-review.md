@@ -20,4 +20,6 @@ If the sitemap lists `/guides/index.html` and that address redirects to `/guides
 
 ## Related resource
 
-Site: https://sportsplusapkdownload.com/
+Site: ggpanalocasino.org
+
+[Visit ggpanalocasino.org](https://ggpanalocasino.org/)
